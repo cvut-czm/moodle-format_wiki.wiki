@@ -4,6 +4,11 @@ Převod bohužel v současnosti není možný. Standartní moodle formáty nepod
 
 ## Jak?
 
+<details><summary>Jak se jmenuje defaultní soubor ve složce?</summary>
+<p>
+Dle standartu dokuwiki 'start'.
+</p>
+</details>
 <details><summary>Jak edituji stránky?</summary>
 <p>
 V horní části stránky naleznete tlačítko 'Editovat stránku'. Po kliknutí na něj se vám zobrazí editace stránky.
@@ -17,5 +22,20 @@ V horní části stránky naleznete tlačítko 'Revize'. Po kliknutí na něj se
 <details><summary>Jak nastavím viditelnost stránky?</summary>
 <p>
 V horní části stránky naleznete tlačítko 'Editovat stránku'. V spodní části této editace je sekce 'Nastavení viditelnosti'.
+</p>
+</details>
+<details><summary>Jak vytvořím novou stránku?</summary>
+<p>
+V levém sidebaru by jste měl vidět tlačítko 'Vytvořit novou stránku'. Pokud tam toto tlačítko není tak naleznete tlačítko 'Vytvořit novou stránku' v settings kurzu (ozubené kolečko).
+</p>
+</details>
+<details><summary>Jak smažu stránku?</summary>
+<p>
+Pod ozubeným kolečkem naleznete tlačítko 'Nastavení wiki'. V něm můžete mazat stránky ikonkou koše vedle stránky.
+</p>
+</details>
+<details><summary>Jak změním viditelnost pro celou složku?</summary>
+<p>
+Pod ozubeným kolečkem naleznete tlačítko 'Nastavení wiki'. V něm můžete měnit viditelnost složek.
 </p>
 </details>
