@@ -2,7 +2,13 @@
 ### Převod mezi ostatními formáty a wiki formátem
 Převod bohužel v současnosti není možný. Standartní moodle formáty nepodporují více-stránkové kurzy, když nepočítáme modul page, který ale rozhodně není plnohodnotnou verzí hlavní stránky.
 
-## Jak?
+## Rozšíření syntaxe
+| syntaxe | význam | 
+| ------- | ------ |
+| ~~activity~~ | Na toto místo v textu se vloží aktivity z moodle. (Bere se první výskyt, pokud se nenachází v textu tak jsou aktivity vloženy na konec.)|
+| ~~toc~~ | Vygeneruje table of contents. (V základu se negeneruje.) |
+
+## FAQ
 
 <details><summary>Jak se jmenuje defaultní soubor ve složce?</summary>
 <p>
