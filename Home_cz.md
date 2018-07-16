@@ -7,6 +7,7 @@ Tento plugin nabízí unikátní možnosti pro tvorbu a správu kurzu
  * **7 druhů markup syntaxí!**
    * ClassicWR, DokuWiki, Edux, JWiki, Markdown, Trac, WR3
  * **Revize**
+ * Revize jsou ukládany jako patch soubory do databáze a šetří místo.
  * Jednoduché spravování kurzu ve stylu dokuwiki.
 
 ## Rychlá navigace
